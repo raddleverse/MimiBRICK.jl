@@ -55,7 +55,7 @@ RobustAdaptiveMetropolisSampler = "1"
 SpecialFunctions = "1, 2"
 Statistics = "1"
 StatsBase = "0.33, 0.34"
-XLSX = "0.12, 0.13"
+XLSX = "0.12, 0.13, 0.14"
 julia = "1.10"
 NetCDF = "0.11, 0.12"
 
